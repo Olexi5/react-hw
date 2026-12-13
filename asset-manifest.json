@@ -1,8 +1,8 @@
 {
   "files": {
-    "main.js": "/hw6react/static/js/main.2a698edd.js",
-    "index.html": "/hw6react/index.html",
-    "main.2a698edd.js.map": "/hw6react/static/js/main.2a698edd.js.map"
+    "main.js": "/react-hw/static/js/main.2a698edd.js",
+    "index.html": "/react-hw/index.html",
+    "main.2a698edd.js.map": "/react-hw/static/js/main.2a698edd.js.map"
   },
   "entrypoints": [
     "static/js/main.2a698edd.js"
